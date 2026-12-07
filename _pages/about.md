@@ -24,7 +24,7 @@ Hello! I am a third-year PhD student in Computer Science at Washington Universit
 > - **Learning and reasoning over graphs.** Teaching LLMs to reason over text-attributed graphs ([GRIP](https://arxiv.org/abs/2511.07457), KDD 2026), and self-supervised learning on multi-channel brain signals, where the correlations between channels are modeled as a graph ([MBrain](https://arxiv.org/abs/2306.13102), KDD 2023).
 > - **Self-improving LLMs and agents.** Reinforcement learning, reward modeling and self-evolution for LLM reasoning ([LoPE](https://arxiv.org/abs/2605.05566), EMNLP 2026; [BetaPRM](https://arxiv.org/abs/2605.15529); [R-Quest](https://arxiv.org/abs/2610.04299)), and on-going work on self-evolving memory for LLM agents.
 >
-> I am seeking **Spring or Summer 2027 Research Scientist Intern and Applied Scientist Intern** opportunities. [Find my CV here]({{ '/repos/CV_DonghongCai_1019.pdf' | relative_url }}).
+> I am seeking **Spring or Summer 2027 Research Scientist Intern and Applied Scientist Intern** opportunities. [Find my CV here]({{ '/repos/CV_DonghongCai_1207.pdf' | relative_url }}).
 
 # 🔥 News
 <div class='news-scroll' markdown="1">
@@ -46,7 +46,7 @@ Hello! I am a third-year PhD student in Computer Science at Washington Universit
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS 2026</div><img src='images/papers/tabdlm.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-[TabDLM: Free-Form Tabular Data Generation via Joint Numerical-Language Diffusion](https://arxiv.org/pdf/2602.22586)
+[TabDLM: Free-Form Tabular Data Generation via Joint Numerical–Language Diffusion](https://arxiv.org/pdf/2602.22586)
 
 **Donghong Cai**, [Jiarui Feng](https://jiaruifeng.github.io/), [Yanbo Wang](https://yanxwb.github.io/), Da Zheng, [Yixin Chen](https://www.cse.wustl.edu/~yixin.chen/), [Muhan Zhang](https://muhanzhang.github.io/)
 
