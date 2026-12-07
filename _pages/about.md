@@ -19,7 +19,12 @@ redirect_from:
 
 Hello! I am a third-year PhD student in Computer Science at Washington University in St. Louis. I'm fortunate to be advised by Prof. [**Yixin Chen**](https://www.cse.wustl.edu/~yixin.chen/) and to work closely with Prof. [**Muhan Zhang**](https://muhanzhang.github.io/) at Peking University. Previously, I received my master's degree from Zhejiang University, where I was advised by Prof. [**Yang Yang**](http://yangy.org/).
 
-> My research focuses on diffusion language models, structured data generation, and LLM reasoning, with a background in self-supervised learning. I am interested in LLM, Agentic AI, reinforcement learning, and self-improving AI systems, and am seeking **Spring or Summer 2027 Research Scientist Intern and Applied Scientist Intern** opportunities. [Find my CV here]({{ '/repos/CV_DonghongCai_1019.pdf' | relative_url }}).
+> My research centers on **large language models**: how they generate, how they reason over structured data such as graphs, and how they learn from feedback.
+> - **Beyond left-to-right generation.** Diffusion language models that learn what to generate and in which order: dependency-structured generation ([MAPLE]({{ '/paper/Dependency-Structured-Generation.pdf' | relative_url }})) and joint numerical-language diffusion for structured data ([TabDLM](https://arxiv.org/abs/2602.22586), NeurIPS 2026).
+> - **Learning and reasoning over graphs.** Teaching LLMs to reason over text-attributed graphs ([GRIP](https://arxiv.org/abs/2511.07457), KDD 2026), and self-supervised learning on multi-channel brain signals, where the correlations between channels are modeled as a graph ([MBrain](https://arxiv.org/abs/2306.13102), KDD 2023).
+> - **Self-improving LLMs and agents.** Reinforcement learning, reward modeling and self-evolution for LLM reasoning ([LoPE](https://arxiv.org/abs/2605.05566), EMNLP 2026; [BetaPRM](https://arxiv.org/abs/2605.15529); [R-Quest](https://arxiv.org/abs/2610.04299)), and on-going work on self-evolving memory for LLM agents.
+>
+> I am seeking **Spring or Summer 2027 Research Scientist Intern and Applied Scientist Intern** opportunities. [Find my CV here]({{ '/repos/CV_DonghongCai_1019.pdf' | relative_url }}).
 
 # 🔥 News
 <div class='news-scroll' markdown="1">
@@ -35,36 +40,9 @@ Hello! I am a third-year PhD student in Computer Science at Washington Universit
 </div>
 
 # 📝 Selected Publications 
+<p class="pub-note">* Equal contribution</p>
 
-[//]: # (published-paper-1: MBrain)
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">KDD 2023</div><img src='images/papers/mbrain.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-[MBrain: A Multi-channel Self-Supervised Learning Framework for Brain Signals](https://dl.acm.org/doi/pdf/10.1145/3580305.3599426)
-
-**Donghong Cai**, [Junru Chen](https://mrnobodycali.github.io/), [Yang Yang](http://yangy.org/), Teng Liu, Yafeng Li
-
-[code ![](https://img.shields.io/github/stars/ilikevegetable/MBrain?style=social)](https://github.com/ilikevegetable/MBrain)
-
-MBrain is the first generalized self-supervised learning framework, which can be applied to pre-train both EEG and SEEG signals.
-</div>
-</div>
-
-[//]: # (published-paper-2: grip)
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">KDD 2026</div><img src='images/papers/grip.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-[GRIP: In-Parameter Graph Reasoning through Fine-Tuning Large Language Models](https://arxiv.org/pdf/2511.07457)
-
-[Jiarui Feng](https://jiaruifeng.github.io/), **Donghong Cai**, [Yixin Chen](https://www.cse.wustl.edu/~yixin.chen/), [Muhan Zhang](https://muhanzhang.github.io/)
-
-[code ![](https://img.shields.io/github/stars/JiaruiFeng/GRIP?style=social)](https://github.com/JiaruiFeng/GRIP)
-
-GRIP is a parameter-efficient framework that injects graph knowledge into LLMs, enabling efficient and context-free inference over text-attributed graphs.
-</div>
-</div>
-
-[//]: # (published-paper-3: tabdlm)
+[//]: # (published-paper-1: tabdlm)
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS 2026</div><img src='images/papers/tabdlm.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
@@ -78,7 +56,47 @@ TabDLM is a unified numerical-language diffusion framework for generating tabula
 </div>
 </div>
 
-[//]: # (published-paper-4: lope)
+[//]: # (published-paper-2: MBrain)
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">KDD 2023</div><img src='images/papers/mbrain.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[MBrain: A Multi-channel Self-Supervised Learning Framework for Brain Signals](https://dl.acm.org/doi/pdf/10.1145/3580305.3599426)
+
+**Donghong Cai\***, [Junru Chen](https://mrnobodycali.github.io/)\*, [Yang Yang](http://yangy.org/), Teng Liu, Yafeng Li
+
+[code ![](https://img.shields.io/github/stars/ilikevegetable/MBrain?style=social)](https://github.com/ilikevegetable/MBrain)
+
+MBrain is the first generalized self-supervised learning framework, which can be applied to pre-train both EEG and SEEG signals.
+</div>
+</div>
+
+[//]: # (published-paper-3: maple)
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint 2026</div><img src='images/papers/maple.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[Dependency-Structured Generation with Masked Diffusion Language Models]({{ '/paper/Dependency-Structured-Generation.pdf' | relative_url }})
+
+[Hanqing Zeng](https://hanqingzeng.com/)\*, [Diyi Hu](https://sites.google.com/a/usc.edu/diyi_hu/)\*, **Donghong Cai\***, [Jiarui Feng](https://jiaruifeng.github.io/), [Yizhe Zhang](https://dreasysnail.github.io/), [Yinglong Xia](https://sites.google.com/site/yinglongxia/), [Yangtian Zhang](https://zytzrh.github.io/), Spilios Evmorfos, Jiayi Liu, [Lizhu Zhang](https://zhanglizhu.github.io/), Hongwei Wang, Hongyu Xiong, [Yang Song](http://sonyis.me/), Xiangjun Fan, [Yixin Chen](https://www.cse.wustl.edu/~yixin.chen/), [Fei Sha](https://feisha.org/)
+
+MAPLE trains masked diffusion language models on reveal orders induced by a teacher-extracted token dependency graph, improving math reasoning and code generation while keeping the standard parallel decoder.
+</div>
+</div>
+
+[//]: # (published-paper-4: grip)
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">KDD 2026</div><img src='images/papers/grip.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[GRIP: In-Parameter Graph Reasoning through Fine-Tuning Large Language Models](https://arxiv.org/pdf/2511.07457)
+
+[Jiarui Feng](https://jiaruifeng.github.io/), **Donghong Cai**, [Yixin Chen](https://www.cse.wustl.edu/~yixin.chen/), [Muhan Zhang](https://muhanzhang.github.io/)
+
+[code ![](https://img.shields.io/github/stars/JiaruiFeng/GRIP?style=social)](https://github.com/JiaruiFeng/GRIP)
+
+GRIP is a parameter-efficient framework that injects graph knowledge into LLMs, enabling efficient and context-free inference over text-attributed graphs.
+</div>
+</div>
+
+[//]: # (published-paper-5: lope)
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">EMNLP 2026</div><img src='images/papers/lope.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 

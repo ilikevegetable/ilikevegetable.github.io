@@ -133,3 +133,10 @@ h1:before, .anchor:before {
         border-radius: 3px;
     }
 }
+
+// Small grey footnote under the Selected Publications heading
+.pub-note {
+    margin: 0 0 -1em;
+    color: #8a8a8a;
+    font-size: 0.8em;
+}
