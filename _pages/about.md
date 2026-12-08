@@ -22,9 +22,9 @@ Hello! I am a third-year PhD student in Computer Science at Washington Universit
 > My research centers on **large language models**: how they generate, how they reason over structured data such as graphs, and how they learn from feedback.
 > - **Beyond left-to-right generation.** Diffusion language models that learn what to generate and in which order: dependency-structured generation ([MAPLE]({{ '/paper/Dependency-Structured-Generation.pdf' | relative_url }})) and joint numerical-language diffusion for structured data ([TabDLM](https://arxiv.org/abs/2602.22586), NeurIPS 2026).
 > - **Learning and reasoning over graphs.** Teaching LLMs to reason over text-attributed graphs ([GRIP](https://arxiv.org/abs/2511.07457), KDD 2026), and self-supervised learning on multi-channel brain signals, where the correlations between channels are modeled as a graph ([MBrain](https://arxiv.org/abs/2306.13102), KDD 2023).
-> - **Self-improving LLMs and agents.** Reinforcement learning, reward modeling and self-evolution for LLM reasoning ([LoPE](https://arxiv.org/abs/2605.05566), EMNLP 2026; [BetaPRM](https://arxiv.org/abs/2605.15529); [R-Quest](https://arxiv.org/abs/2610.04299)), and on-going work on self-evolving memory for LLM agents.
+> - **Self-improving LLMs and agents.** Reinforcement learning and self-evolution for LLM reasoning ([LoPE](https://arxiv.org/abs/2605.05566), EMNLP 2026; [BetaPRM](https://arxiv.org/abs/2605.15529); [R-Quest](https://arxiv.org/abs/2610.04299)), and on-going work on self-evolving memory for LLM agents.
 >
-> I am seeking **Spring or Summer 2027 Research Scientist Intern and Applied Scientist Intern** opportunities. [Find my CV here]({{ '/repos/CV_DonghongCai_1207.pdf' | relative_url }}).
+> I am seeking **Spring or Summer 2027 Research Scientist Intern and Applied Scientist Intern** opportunities. Please feel free to [reach out by email](mailto:donghongcai98@gmail.com) if you think I could be a good fit. [Find my CV here]({{ '/repos/CV_DonghongCai_1207.pdf' | relative_url }}).
 
 # 🔥 News
 <div class='news-scroll' markdown="1">
