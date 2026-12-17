@@ -119,7 +119,7 @@ LoPE is a simple yet effective training framework that prepends random Lorem Ips
 
 [Jinyuan Li](https://sites.google.com/view/jinyuanli), [Chengsong Huang](https://chengsong-huang.github.io/), [Langlin Huang](https://shrango.github.io/), **Donghong Cai**, [Shiping Gao](https://github.com/gaoshiping), [Yuyi Yang](https://yyuyi.github.io/), [Jiaxin Huang](https://teapot123.github.io/)
 
-[project page](https://jinyuanli0012.github.io/R-Quest/) [code ![](https://img.shields.io/github/stars/JinYuanLi0012/R-Quest?style=social)](https://github.com/JinYuanLi0012/R-Quest)
+[project page](https://jinyuanli0012.github.io/R-Quest/), [code ![](https://img.shields.io/github/stars/JinYuanLi0012/R-Quest?style=social)](https://github.com/JinYuanLi0012/R-Quest)
 
 R-Quest sustains self-evolution in reasoning models by using question validity and novelty feedback to reject invalid and repeated self-generated questions, keeping performance gains stable over ten rounds of self-training.
 </div>
