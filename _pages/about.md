@@ -111,6 +111,20 @@ LoPE is a simple yet effective training framework that prepends random Lorem Ips
 </div>
 </div>
 
+[//]: # (published-paper-6: rquest)
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src='images/papers/rquest.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[Questioning the Questions: Sustaining Self-Evolution in Reasoning Models](https://arxiv.org/pdf/2610.04299)
+
+[Jinyuan Li](https://sites.google.com/view/jinyuanli), [Chengsong Huang](https://chengsong-huang.github.io/), [Langlin Huang](https://shrango.github.io/), **Donghong Cai**, [Shiping Gao](https://github.com/gaoshiping), [Yuyi Yang](https://yyuyi.github.io/), [Jiaxin Huang](https://teapot123.github.io/)
+
+[code ![](https://img.shields.io/github/stars/JinYuanLi0012/R-Quest?style=social)](https://github.com/JinYuanLi0012/R-Quest) [project page](https://jinyuanli0012.github.io/R-Quest/)
+
+R-Quest sustains self-evolution in reasoning models by using question validity and novelty feedback to reject invalid and repeated self-generated questions, keeping performance gains stable over ten rounds of self-training.
+</div>
+</div>
+
 [//]: # (# 🎖 Honors and Awards)
 
 [//]: # (- *2021.10* Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. )
