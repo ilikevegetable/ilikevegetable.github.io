@@ -7,7 +7,7 @@
 
 # Site Settings
 title                    : "Donghong Cai - Homepage"
-description              : "Working on LLM reasoning, LLM agents, diffusion language models, and graph learning."
+description              : "Working on LLMs, diffusion language models, structured data synthesis, and graph learning."
 repository               : "ilikevegetable/ilikevegetable.github.io"
 google_scholar_stats_use_cdn : true
 
