@@ -140,3 +140,15 @@ h1:before, .anchor:before {
     color: #8a8a8a;
     font-size: 0.8em;
 }
+
+// Colored sidebar icons (LinkedIn and GitHub already use their brand colors)
+.author__urls {
+    .fa-map-marker      { color: #e57373; }  // soft red pin
+    .fa-envelope {                           // blue gradient like macOS Mail
+        background: linear-gradient(180deg, #52b8ff 0%, #1471f0 100%);
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+    }
+    .fa-graduation-cap  { color: #4285f4; }  // Google Scholar blue
+}
