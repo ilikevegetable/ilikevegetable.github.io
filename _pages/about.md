@@ -20,17 +20,18 @@ redirect_from:
 Hello! I am a third-year PhD student in Computer Science at Washington University in St. Louis. I'm fortunate to be advised by Prof. [**Yixin Chen**](https://www.cse.wustl.edu/~yixin.chen/) and to work closely with Prof. [**Muhan Zhang**](https://muhanzhang.github.io/) at Peking University. Previously, I received my master's degree from Zhejiang University, where I was advised by Prof. [**Yang Yang**](http://yangy.org/).
 
 > My research centers on **large language models**: how they generate, how they reason over structured data such as graphs, and how they learn from feedback.
-> - **Beyond left-to-right generation.** Diffusion language models that learn what to generate and in which order: dependency-structured generation ([MAPLE]({{ '/paper/Dependency-Structured-Generation.pdf' | relative_url }})) and joint numerical-language diffusion for structured data ([TabDLM](https://arxiv.org/abs/2602.22586), NeurIPS 2026).
+> - **Beyond left-to-right generation.** Diffusion language models that learn what to generate and in which order: dependency-structured generation ([MAPLE]({{ '/paper/Dependency-Structured-Generation.pdf' | relative_url }}), ICLR 2027) and joint numerical-language diffusion for structured data ([TabDLM](https://arxiv.org/abs/2602.22586), NeurIPS 2026).
 > - **Learning and reasoning over graphs.** Teaching LLMs to reason over text-attributed graphs ([GRIP](https://arxiv.org/abs/2511.07457), KDD 2026), and self-supervised learning on multi-channel brain signals, where the correlations between channels are modeled as a graph ([MBrain](https://arxiv.org/abs/2306.13102), KDD 2023).
-> - **Self-improving LLMs and agents.** Reinforcement learning and self-evolution for LLM reasoning ([LoPE](https://arxiv.org/abs/2605.05566), EMNLP 2026; [BetaPRM](https://arxiv.org/abs/2605.15529); [R-Quest](https://arxiv.org/abs/2610.04299)), and on-going work on self-evolving memory for LLM agents.
+> - **Self-improving LLMs and agents.** Reinforcement learning and self-evolution for LLM reasoning ([Nonsense Helps (LoPE)](https://arxiv.org/abs/2605.05566), EMNLP 2026; [R-Quest](https://arxiv.org/abs/2610.04299), ICLR 2027; [BetaPRM](https://arxiv.org/abs/2605.15529)), and on-going work on self-evolving memory for LLM agents.
 >
-> I am seeking **Spring or Summer 2027 Research Scientist Intern and Applied Scientist Intern** opportunities. Please feel free to [reach out by email](mailto:donghongcai98@gmail.com) if you think I could be a good fit. [Find my CV here]({{ '/repos/CV_DonghongCai_1207.pdf' | relative_url }}).
+> I am seeking **Spring or Summer 2027 Research Scientist Intern and Applied Scientist Intern** opportunities. Please feel free to [reach out by email](mailto:donghongcai98@gmail.com) if you think I could be a good fit. [Find my CV here]({{ '/repos/CV_DonghongCai_1217.pdf' | relative_url }}).
 
 # 🔥 News
 <div class='news-scroll' markdown="1">
 
+- *2026.12*: &nbsp;🎉🎉 Two papers are accepted to ICLR 2027: [MAPLE]({{ '/paper/Dependency-Structured-Generation.pdf' | relative_url }}) and [R-Quest](https://arxiv.org/abs/2610.04299)!
 - *2026.09*: &nbsp;🎉🎉 [TabDLM](https://arxiv.org/abs/2602.22586) is accepted by NeurIPS 2026!
-- *2026.08*: &nbsp;🎉🎉 [LoPE](https://arxiv.org/abs/2605.05566) is accepted by EMNLP 2026!
+- *2026.08*: &nbsp;🎉🎉 [Nonsense Helps (LoPE)](https://arxiv.org/abs/2605.05566) is accepted by EMNLP 2026!
 - *2026.05*: &nbsp;🎉🎉 [GRIP](https://arxiv.org/abs/2511.07457) is accepted by KDD 2026!
 - *2026.02*: &nbsp;🔥🔥 [TabDLM](https://arxiv.org/abs/2602.22586) released, we proposed a unified numerical-language diffusion framework for generating high-fidelity tabular data with numerical, categorical and free-form text features.
 - *2025.11*: &nbsp;🔥🔥 [GRIP](https://arxiv.org/abs/2511.07457) released, GRIP is a parameter-efficient framework that injects graph knowledge into LLMs, enabling efficient and context-free reasoning over large-scale text-attributed graphs.
@@ -71,7 +72,7 @@ MBrain is the first generalized self-supervised learning framework, which can be
 </div>
 
 [//]: # (published-paper-3: maple)
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint 2026</div><img src='images/papers/maple.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src='images/papers/maple.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [Dependency-Structured Generation with Masked Diffusion Language Models]({{ '/paper/Dependency-Structured-Generation.pdf' | relative_url }})
