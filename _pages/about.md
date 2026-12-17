@@ -19,8 +19,8 @@ redirect_from:
 
 Hello! I am a third-year PhD student in Computer Science at Washington University in St. Louis. I'm fortunate to be advised by Prof. [**Yixin Chen**](https://www.cse.wustl.edu/~yixin.chen/) and to work closely with Prof. [**Muhan Zhang**](https://muhanzhang.github.io/) at Peking University. Previously, I received my master's degree from Zhejiang University, where I was advised by Prof. [**Yang Yang**](http://yangy.org/).
 
-> My research focuses on **large language models** (including diffusion language models), structured data synthesis, and graph learning.
-> - **Beyond left-to-right generation.** Diffusion language models that learn what to generate and in which order: dependency-structured generation ([MAPLE]({{ '/paper/Dependency-Structured-Generation.pdf' | relative_url }}), ICLR 2027) and joint numerical-language diffusion for structured data ([TabDLM](https://arxiv.org/abs/2602.22586), NeurIPS 2026).
+> My research focuses on **large language models** (including diffusion large language models), structured data synthesis, and graph learning.
+> - **Beyond left-to-right generation.** Diffusion large language models (dLLMs) that learn what to generate and in which order: dependency-structured generation ([MAPLE]({{ '/paper/Dependency-Structured-Generation.pdf' | relative_url }}), ICLR 2027) and joint numerical-language diffusion for structured data ([TabDLM](https://arxiv.org/abs/2602.22586), NeurIPS 2026).
 > - **Learning and reasoning over graphs.** Teaching LLMs to reason over text-attributed graphs ([GRIP](https://arxiv.org/abs/2511.07457), KDD 2026), and self-supervised learning on multi-channel brain signals, where the correlations between channels are modeled as a graph ([MBrain](https://arxiv.org/abs/2306.13102), KDD 2023).
 > - **LLM/agent self-evolution.** I also have experience with, and a strong interest in, reinforcement learning and LLM/agent self-evolution ([Nonsense Helps (LoPE)](https://arxiv.org/abs/2605.05566), EMNLP 2026; [R-Quest](https://arxiv.org/abs/2610.04299), ICLR 2027; [BetaPRM](https://arxiv.org/abs/2605.15529)), including on-going work on self-evolving memory for LLM agents.
 >
