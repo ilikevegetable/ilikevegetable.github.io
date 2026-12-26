@@ -81,7 +81,7 @@ MBrain is the first generalized self-supervised learning framework, which can be
 **Donghong Cai**, [Jiarui Feng](https://jiaruifeng.github.io/), [Yanbo Wang](https://yanxwb.github.io/), Da Zheng, [Yixin Chen](https://www.cse.wustl.edu/~yixin.chen/), [Muhan Zhang](https://muhanzhang.github.io/)
 {: .paper-authors}
 
-TabDLM is a unified numerical-language diffusion framework for generating tabular data with both numerical, categorical and free-form text features.
+We formalize the important yet underexplored problem of free-form tabular data generation and propose TabDLM, the first joint numerical–language diffusion model for generating tables with numerical, categorical, and free-form text features.
 {: .paper-summary}
 </div>
 </div>
@@ -148,7 +148,7 @@ LoPE is a simple yet effective training framework that prepends random Lorem Ips
 <button class="paper-thumb" type="button" aria-haspopup="dialog" aria-label="Enlarge the R-Quest figure"><img src="images/papers/rquest.png" alt="R-Quest overview figure"></button>
 <div class="paper-box-text" markdown="1">
 
-<span class="paper-venue">ICLR 2027</span> <span class="paper-links">[project page](https://jinyuanli0012.github.io/R-Quest/), [code](https://github.com/JinYuanLi0012/R-Quest)</span>
+<span class="paper-venue">ICLR 2027</span> <span class="paper-links">[code](https://github.com/JinYuanLi0012/R-Quest)</span>
 {: .paper-meta}
 
 [Questioning the Questions: Sustaining Self-Evolution in Reasoning Models](https://arxiv.org/pdf/2610.04299)
