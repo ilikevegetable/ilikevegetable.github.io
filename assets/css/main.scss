@@ -42,16 +42,6 @@
 @import "latte-gallery";
 @import "home";
 
-$scroll_offset : 2em;
-h1:before, .anchor:before { 
-    content: ''; 
-    display: block; 
-    position: relative; 
-    width: 0; 
-    height: $scroll_offset; 
-    margin-top: -$scroll_offset;
-}
-
 // Colored sidebar icons (LinkedIn and GitHub already use their brand colors)
 .author__urls {
     .fa-map-marker      { color: #e57373; }  // soft red pin

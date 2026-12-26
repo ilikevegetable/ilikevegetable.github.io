@@ -42,9 +42,23 @@ $home-red     : #b3202f;   // internship line only
   color: $home-text;
   line-height: 1.6;
 
-  p,
-  li {
-    text-wrap: pretty; // no single word left alone on the last line
+  // No single word left alone on the last line. Desktop only: phones wrap too tightly to gain from it.
+  @include breakpoint($large) {
+    p,
+    li {
+      text-wrap: pretty;
+    }
+  }
+
+  // Jump targets. Kept out of the layout on purpose: the old negative-margin trick made
+  // iPhone Safari pull the whole text up over the portrait.
+  .anchor {
+    position: absolute;
+    top: 0;
+  }
+
+  h1 {
+    scroll-margin-top: 4.5rem; // clears the sticky navigation bar
   }
 
   // Section titles: large type over a hairline that starts with a short navy stroke
