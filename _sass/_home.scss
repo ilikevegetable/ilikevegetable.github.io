@@ -1,0 +1,574 @@
+/* ==========================================================================
+   HOMEPAGE: intro, news, publications, figure zoom
+   ========================================================================== */
+
+$home-navy    : #1d4585;   // links, venues, accents
+$home-ink     : #1f2933;   // titles, own name
+$home-text    : #3d4852;   // body text
+$home-muted   : #6b7785;   // co-authors, dates, notes
+$home-line    : #e6eaef;   // hairlines
+$home-tint    : #f6f8fb;   // light panel
+$home-red     : #b3202f;   // internship line only
+
+// Slightly narrower page: shorter lines are easier to read
+#main,
+.masthead__inner-wrap {
+  @include breakpoint($x-large) {
+    max-width: 1200px;
+  }
+}
+
+.masthead {
+  border-bottom-color: $home-line;
+  background-color: rgba(255, 255, 255, 0.92);
+  -webkit-backdrop-filter: blur(8px);
+          backdrop-filter: blur(8px);
+
+  .masthead__menu-item a {
+    color: $home-muted;
+
+    &:hover {
+      color: $home-navy;
+    }
+  }
+
+  .masthead__menu-item--lg a {
+    color: $home-ink;
+  }
+}
+
+.page__content {
+  padding: 0.5em 0 3em;
+  color: $home-text;
+  line-height: 1.6;
+
+  p,
+  li {
+    text-wrap: pretty; // no single word left alone on the last line
+  }
+
+  // Section titles: large type over a hairline that starts with a short navy stroke
+  h1 {
+    position: relative;
+    margin: 1.7em 0 0.7em;
+    padding-bottom: 0.4em;
+    border-bottom: 1px solid $home-line;
+    color: $home-ink;
+    font-size: 1.55em;
+    letter-spacing: -0.005em;
+
+    &:after {
+      content: '';
+      position: absolute;
+      left: 0;
+      bottom: -2px;
+      width: 2em;
+      height: 3px;
+      border-radius: 2px;
+      background: $home-navy;
+    }
+  }
+
+  a {
+    color: $home-navy;
+    text-decoration: none;
+
+    &:hover {
+      text-decoration: underline;
+      text-underline-offset: 0.18em;
+    }
+  }
+
+  > p {
+    margin-bottom: 0.8em;
+  }
+
+  .research-list {
+    margin: 0;
+    padding-inline-start: 1.2em;
+
+    li {
+      margin-bottom: 0.45em;
+    }
+
+    li::marker {
+      color: $home-navy;
+    }
+
+    strong {
+      color: $home-ink;
+    }
+  }
+
+  // Internship line: the one thing on the page that is boxed and red
+  .seeking {
+    margin: 1.3em 0 0;
+    padding: 0.85em 1.2em;
+    border-left: 3px solid $home-red;
+    border-radius: 0 6px 6px 0;
+    background: $home-tint;
+    font-style: normal;
+
+    p {
+      margin: 0;
+    }
+
+    strong {
+      color: $home-red;
+    }
+  }
+}
+
+/*
+   Sidebar
+   ========================================================================== */
+
+$sidebar-width: 200px;
+
+.sidebar {
+  @include breakpoint($large) {
+    width: $sidebar-width;
+  }
+}
+
+.page {
+  @include breakpoint($large) {
+    width: calc(100% - #{$sidebar-width} - 3.4em);
+    padding-left: 0;
+  }
+}
+
+// Portrait: slightly taller than a circle (cropped, never squeezed)
+.author__avatar img {
+  aspect-ratio: 7 / 8;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: 37% 50%; // the face sits left of centre in the photo
+
+  @include breakpoint($large) {
+    width: 164px;
+    padding: 0;
+    border: 0;
+  }
+}
+
+.sidebar .author__name {
+  margin: 0;
+  color: $home-ink;
+  font-size: 1.5em;
+  line-height: 1.25;
+
+  @include breakpoint($large) {
+    margin-top: 0.8em;
+  }
+}
+
+.author__name-native {
+  display: block;
+  margin-top: 0.25em;
+  color: $home-muted;
+  font-size: 0.68em;
+  font-weight: 400;
+  letter-spacing: 0.1em;
+}
+
+.sidebar .author__bio {
+  margin: 0.7em 0 0;
+  color: $home-text;
+  font-size: 0.95em;
+  text-wrap: pretty;
+}
+
+.sidebar .author__urls li {
+  margin: 0;
+  color: $home-text;
+  font-size: 0.95em;
+
+  a {
+    margin: 0;
+    padding: 0;
+    font-size: 1em;
+
+    &:hover {
+      color: $home-navy;
+      text-decoration: none;
+    }
+  }
+
+  + li {
+    margin-top: 0.5em;
+  }
+
+  i {
+    width: 1.3em;
+    margin-right: 0.45em;
+    text-align: center;
+  }
+}
+
+.sidebar .author__urls .author__focus {
+  margin: 0.6em 0 1.1em;
+  padding-bottom: 1.1em;
+  border-bottom: 1px solid $home-line;
+  color: $home-muted;
+  text-wrap: balance;
+  white-space: normal;
+}
+
+// Below the sidebar breakpoint: portrait and name in a row, contact icons underneath
+.profile_box {
+  @include breakpoint(max-width ($large - 1px)) {
+    flex-wrap: wrap;
+    column-gap: 1em;
+
+    .author__content {
+      flex: 1;
+    }
+
+    .author__urls-wrapper {
+      width: 100%;
+      margin-top: 0.8em;
+    }
+
+    .author__urls_sm {
+      display: flex;
+      gap: 1.1em;
+      padding: 0;
+      font-size: 1.45em;
+      color: $home-muted;
+    }
+  }
+}
+
+/*
+   Dated lists (news, education, work): the date sits in its own column
+   ========================================================================== */
+
+.page__content .dated-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  li {
+    position: relative;
+    margin: 0;
+    padding: 0.32em 0 0.32em 5.2em;
+  }
+
+  li > em:first-child {
+    position: absolute;
+    left: 0;
+    color: $home-muted;
+    font-style: normal;
+    font-variant-numeric: tabular-nums;
+  }
+
+  strong {
+    color: $home-navy;
+  }
+}
+
+.page__content .dated-list--range strong {
+  color: $home-ink;
+}
+
+.page__content .dated-list--range li {
+  padding-left: 11em;
+
+  @include breakpoint(max-width $small) {
+    padding-left: 0;
+
+    > em:first-child {
+      display: block;
+      position: static;
+    }
+  }
+}
+
+// News: the latest four items, with a button underneath that shows the rest.
+// Without JavaScript every item is visible and the button is not.
+.news-toggle {
+  display: none;
+  align-items: center;
+  margin: 0.35em 0 0 (5.2em / 0.92); // lines up with the news text
+  padding: 0.2em 0;
+  border: 0;
+  background: none;
+  color: $home-navy;
+  font-family: inherit;
+  font-size: 0.92em;
+  line-height: 1.5;
+  -webkit-appearance: none;
+          appearance: none;
+  cursor: pointer;
+
+  &:after {
+    content: "\f078"; // chevron
+    margin-left: 0.5em;
+    font-family: "Font Awesome 5 Free";
+    font-size: 0.7em;
+    font-weight: 900;
+    transition: transform 0.2s;
+  }
+
+  &:hover {
+    text-decoration: underline;
+    text-underline-offset: 0.18em;
+  }
+
+  &[aria-expanded="true"]:after {
+    transform: rotate(180deg);
+  }
+}
+
+.js {
+  .news-toggle {
+    display: inline-flex;
+  }
+
+  .news:not(.is-open) li:nth-child(n + 5) {
+    display: none;
+  }
+}
+
+/*
+   Publications
+   ========================================================================== */
+
+// Small grey footnote under the Selected Publications heading
+.page__content .pub-note {
+  margin: 0;
+  color: #8a8a8a;
+  font-size: 0.8em;
+}
+
+.paper-box {
+  display: grid;
+  grid-template-columns: 200px minmax(0, 1fr);
+  column-gap: 1.6em;
+  align-items: center;
+  padding: 1.15em 0;
+
+  + .paper-box {
+    border-top: 1px solid $home-line;
+  }
+
+  @include breakpoint(max-width $small) {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 0.8em;
+  }
+}
+
+.paper-thumb {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 116px;
+  padding: 6px;
+  border: 1px solid $home-line;
+  border-radius: 8px;
+  background: #fff;
+  -webkit-appearance: none;
+          appearance: none;
+  cursor: zoom-in;
+  transition: border-color 0.2s, box-shadow 0.2s;
+
+  img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+
+  &:hover,
+  &:focus-visible {
+    border-color: #b4c3d9;
+    box-shadow: 0 4px 14px rgba(29, 69, 133, 0.14);
+
+    &:after {
+      opacity: 1;
+    }
+  }
+
+  // Magnifier hint in the corner
+  &:after {
+    content: "\f00e";
+    position: absolute;
+    right: 6px;
+    bottom: 6px;
+    display: grid;
+    place-items: center;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background: $home-navy;
+    color: #fff;
+    font-family: "Font Awesome 5 Free";
+    font-size: 11px;
+    font-weight: 900;
+    line-height: 1;
+    opacity: 0;
+    transition: opacity 0.2s;
+  }
+
+  @include breakpoint(max-width $small) {
+    order: 2;
+    max-width: 260px;
+    height: 140px;
+  }
+}
+
+// Venue on the left, links at the right edge
+.page__content .paper-meta {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin: 0;
+  font-size: 0.86em;
+  line-height: 1.7;
+}
+
+.page__content .paper-links a[href*="github.com"]:before {
+  content: "\f09b";
+  margin-right: 0.35em;
+  font-family: "Font Awesome 5 Brands";
+  font-size: 1.05em;
+  font-weight: 400;
+}
+
+.paper-venue {
+  display: inline-block;
+  padding: 0.12em 0.65em;
+  border-radius: 4px;
+  background: $home-navy;
+  color: #fff;
+  font-weight: 600;
+  line-height: 1.5;
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+}
+
+.page__content .paper-title {
+  margin: 0.4em 0 0.2em;
+  font-size: 1.12em;
+  font-weight: 700;
+  line-height: 1.35;
+
+  a {
+    color: $home-ink;
+
+    &:hover {
+      color: $home-navy;
+    }
+  }
+}
+
+.page__content .paper-authors {
+  margin: 0;
+  color: $home-muted;
+  font-size: 0.92em;
+  line-height: 1.5;
+
+  a {
+    color: inherit;
+
+    &:hover {
+      color: $home-navy;
+    }
+  }
+
+  strong {
+    color: $home-ink;
+  }
+}
+
+.page__content .paper-summary {
+  margin: 0.3em 0 0;
+  font-size: 0.92em;
+  line-height: 1.5;
+}
+
+/*
+   Enlarged figure
+   ========================================================================== */
+
+.paper-zoom[hidden] {
+  display: none;
+}
+
+.paper-zoom {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  display: grid;
+  place-items: center;
+  padding: 2rem 1.25rem;
+  cursor: zoom-out;
+}
+
+.paper-zoom__backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(24, 34, 48, 0.32);
+  -webkit-backdrop-filter: blur(9px);
+          backdrop-filter: blur(9px);
+}
+
+.paper-zoom__card {
+  position: relative;
+  box-sizing: border-box;
+  padding: 1.25rem 1.25rem 0.9rem;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 24px 70px rgba(15, 25, 40, 0.35);
+  cursor: default;
+}
+
+.paper-zoom__image {
+  display: block; // width and height are set in paper-zoom.js
+  margin: 0 auto;
+  transition: none;
+}
+
+.paper-zoom__caption {
+  margin: 0.8rem auto 0;
+  color: $home-text;
+  font-size: 0.95rem;
+  line-height: 1.4;
+  text-align: center;
+}
+
+.paper-zoom__close {
+  position: absolute;
+  top: -0.9rem;
+  right: -0.9rem;
+  display: grid;
+  place-items: center;
+  width: 2.3rem;
+  height: 2.3rem;
+  padding: 0;
+  border: 1px solid $home-line;
+  border-radius: 50%;
+  background: #fff;
+  color: $home-ink;
+  box-shadow: 0 3px 12px rgba(15, 25, 40, 0.25);
+  -webkit-appearance: none;
+          appearance: none;
+  cursor: pointer;
+
+  svg {
+    display: block;
+    width: 0.85rem;
+    height: 0.85rem;
+  }
+
+  &:hover {
+    background: $home-navy;
+    color: #fff;
+  }
+
+  &:focus-visible {
+    outline: 2px solid rgba($home-navy, 0.4);
+    outline-offset: 2px;
+  }
+}

@@ -4,25 +4,25 @@ main:
     url: "/#about-me"
 
   - title: "News"
-    url: "/#-news"
+    url: "/#news"
 
   - title: "Publications"
-    url: "/#-selected-publications"
+    url: "/#selected-publications"
 
 #  - title: "Honors and Awards"
 #    url: "/#-honors-and-awards"
 
   - title: "Educations"
-    url: "/#-educations"
+    url: "/#educations"
 
 #  - title: "Invited Talks"
 #    url: "/#-invited-talks"
 
   - title: "Work Experience"
-    url: "/#-work-experience"
+    url: "/#work-experience"
 
   - title: "Misc"
-    url: "/#-misc"
+    url: "/#misc"
 
   - title: "CV"
     url: /repos/CV_DonghongCai_1217.pdf
