@@ -1,0 +1,18 @@
+{% comment %} Contact links as one row of icon tiles; addresses come from the author block in _config.yml {% endcomment %}
+<div class="contact-links">
+  {% if site.author.email %}
+    <a href="mailto:{{ site.author.email }}" title="Email" aria-label="Email"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="M3 7l9 6.500L21 7"/></svg></a>
+  {% endif %}
+  {% if site.author.googlescholar %}
+    <a href="{{ site.author.googlescholar }}" title="Google Scholar" aria-label="Google Scholar"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M5.242 13.769L0 9.500 12 0l12 9.500-5.242 4.269C17.548 11.249 14.978 9.500 12 9.500c-2.977 0-5.548 1.748-6.758 4.269z"/><circle cx="12" cy="17.300" r="6.100"/></svg></a>
+  {% endif %}
+  {% if site.author.github %}
+    <a href="https://github.com/{{ site.author.github }}" title="GitHub" aria-label="GitHub"><i class="fab fa-github" aria-hidden="true"></i></a>
+  {% endif %}
+  {% if site.author.linkedin %}
+    <a href="https://www.linkedin.com/in/{{ site.author.linkedin }}" title="LinkedIn" aria-label="LinkedIn"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a>
+  {% endif %}
+  {% if site.author.cv %}
+    <a href="{{ site.author.cv | relative_url }}" target="_blank" rel="noopener noreferrer" title="CV" aria-label="CV"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2.500H6.500a2 2 0 0 0-2 2v15a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V8z"/><path d="M14 2.500V8h5.500M8.500 13h7M8.500 17h4.500"/></svg></a>
+  {% endif %}
+</div>

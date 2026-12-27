@@ -2,22 +2,28 @@
 permalink: /
 title: ""
 excerpt: ""
-author_profile: true
 redirect_from: 
   - /about/
   - /about.html
 ---
 
-{% if site.google_scholar_stats_use_cdn %}
-{% assign gsDataBaseUrl = "https://cdn.jsdelivr.net/gh/" | append: site.repository | append: "@" %}
-{% else %}
-{% assign gsDataBaseUrl = "https://raw.githubusercontent.com/" | append: site.repository | append: "/" %}
-{% endif %}
-{% assign url = gsDataBaseUrl | append: "google-scholar-stats/gs_data_shieldsio.json" %}
-
 <span class='anchor' id='about-me'></span>
 
+<div class="hero">
+<img class="hero__portrait" src="{{ site.author.avatar }}" alt="{{ site.author.name | strip_html }}" width="900" height="1200">
+<h1 class="hero__name">Donghong Cai <span>蔡东鸿</span></h1>
+<div class="hero__bio" markdown="1">
+
 Hello! I am a third-year PhD student in Computer Science at Washington University in St. Louis. I'm fortunate to be advised by Prof. [**Yixin Chen**](https://www.cse.wustl.edu/~yixin.chen/) and to work closely with Prof. [**Muhan Zhang**](https://muhanzhang.github.io/) at Peking University. Previously, I received my master's degree from Zhejiang University, where I was advised by Prof. [**Yang Yang**](http://yangy.org/).
+
+</div>
+<div class="hero__links">{% include profile-links.html %}</div>
+</div>
+
+> I am seeking **Spring or Summer 2027 Research Scientist Intern and Applied Scientist Intern** opportunities. Please feel free to [reach out by email](mailto:donghongcai98@gmail.com) if you think I could be a good fit. [Find my CV here]({{ site.author.cv | relative_url }}).
+{: .seeking}
+
+# Research Interests
 
 My research focuses on LLMs, dLLMs, structured data synthesis, and graph learning. Specifically, my work includes:
 
@@ -25,9 +31,6 @@ My research focuses on LLMs, dLLMs, structured data synthesis, and graph learnin
 - **Learning and reasoning over graphs.** Teaching LLMs to reason over text-attributed graphs ([GRIP](https://arxiv.org/abs/2511.07457), KDD 2026), and self-supervised learning on multi-channel brain signals, where the correlations between channels are modeled as a graph ([MBrain](https://arxiv.org/abs/2306.13102), KDD 2023).
 - **Self-evolving LLMs/agents.** I also have experience with, and a strong interest in, reinforcement learning and self-evolving LLMs/agents ([Nonsense Helps (LoPE)](https://arxiv.org/abs/2605.05566), EMNLP 2026; [R-Quest](https://arxiv.org/abs/2610.04299), ICLR 2027; [BetaPRM](https://arxiv.org/abs/2605.15529)), including on-going work on self-evolving memory for LLM agents.
 {: .research-list}
-
-> I am seeking **Spring or Summer 2027 Research Scientist Intern and Applied Scientist Intern** opportunities. Please feel free to [reach out by email](mailto:donghongcai98@gmail.com) if you think I could be a good fit. [Find my CV here]({{ '/repos/CV_DonghongCai_1217.pdf' | relative_url }}).
-{: .seeking}
 
 # News
 <div class="news" markdown="1">
@@ -162,12 +165,6 @@ R-Quest sustains self-evolution in reasoning models by using question validity a
 </div>
 </div>
 
-[//]: # (# 🎖 Honors and Awards)
-
-[//]: # (- *2021.10* Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. )
-
-[//]: # (- *2021.09* Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. )
-
 # Educations
 - *2024.08 - present* Ph.D., Computer Science, **Washington University in St. Louis**, Saint Louis, US.
 - *2020.09 - 2023.03* Master's, Software Engineering, **Zhejiang University**, Hangzhou, China.
@@ -208,5 +205,3 @@ R-Quest sustains self-evolution in reasoning models by using question validity a
 <script src="{{ '/assets/js/latte-gallery.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
 <script src="{{ '/assets/js/news-toggle.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
 <script src="{{ '/assets/js/paper-zoom.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
-
-[//]: # ([![Hits]&#40;https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Filikevegetable.github.io&count_bg=%2379C83D&title_bg=%23555555&icon=&icon_color=%23E7E7E7&title=visits&edge_flat=false&#41;]&#40;https://hits.seeyoufarm.com&#41;)

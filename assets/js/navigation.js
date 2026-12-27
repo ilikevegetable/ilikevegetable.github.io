@@ -1,9 +1,7 @@
 /*
-* Greedy Navigation
-*
-* http://codepen.io/lukejacksonn/pen/PwmwWV
-*
-*/
+ * Top navigation: links that do not fit move into the menu button (Greedy Navigation,
+ * http://codepen.io/lukejacksonn/pen/PwmwWV), and jumps within the page scroll smoothly.
+ */
 
 var $nav = $('#site-nav');
 var $btn = $('#site-nav button');
@@ -70,3 +68,8 @@ $btn.on('click', function() {
 });
 
 updateNav();
+
+// Stop 67px above the target so the sticky bar does not cover the section title
+$(function () {
+  $('a').smoothScroll({offset: -67});
+});

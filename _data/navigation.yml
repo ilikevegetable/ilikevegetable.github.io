@@ -1,4 +1,4 @@
-# main links links
+# Links in the top bar
 main:
   - title: "About Me"
     url: "/#about-me"
@@ -9,21 +9,11 @@ main:
   - title: "Publications"
     url: "/#selected-publications"
 
-#  - title: "Honors and Awards"
-#    url: "/#-honors-and-awards"
-
   - title: "Educations"
     url: "/#educations"
-
-#  - title: "Invited Talks"
-#    url: "/#-invited-talks"
 
   - title: "Work Experience"
     url: "/#work-experience"
 
   - title: "Misc"
     url: "/#misc"
-
-  - title: "CV"
-    url: /repos/CV_DonghongCai_1217.pdf
-    target: "_blank"

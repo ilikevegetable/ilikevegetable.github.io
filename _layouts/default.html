@@ -1,7 +1,5 @@
 ---
-layout: compress
 ---
-
 <!doctype html>
 <html lang="en" class="no-js">
   <head>
@@ -11,12 +9,9 @@ layout: compress
 
   <body>
 
-    {% include browser-upgrade.html %}
     {% include masthead.html %}
 
     <div id="main" role="main">
-      {% include sidebar.html %}
-    
       <article class="page" itemscope itemtype="http://schema.org/CreativeWork">
         {% if page.title %}<meta itemprop="headline" content="{{ page.title | markdownify | strip_html | strip_newlines | escape_once }}">{% endif %}
         <div class="page__inner-wrap">
@@ -26,6 +21,14 @@ layout: compress
         </div>
       </article>
     </div>
+
+    {% comment %} The dates come from the build, so every push refreshes them {% endcomment %}
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <span>&copy; {{ site.time | date: "%Y" }} {{ site.author.name | split: "<br>" | first | strip }}</span>
+        <span>Last updated: {{ site.time | date: "%B %Y" }}</span>
+      </div>
+    </footer>
 
     {% include scripts.html %}
 

@@ -1,5 +1,5 @@
 /* ==========================================================================
-   HOMEPAGE: intro, news, publications, figure zoom
+   HOMEPAGE: header, research, news, publications, figure zoom, footer
    ========================================================================== */
 
 $home-navy    : #1d4585;   // links, venues, accents
@@ -15,7 +15,7 @@ $home-red     : #b3202f;   // internship line only
 #main,
 .masthead__inner-wrap {
   @include breakpoint($x-large) {
-    max-width: 1200px;
+    max-width: 980px;
   }
 }
 
@@ -117,7 +117,7 @@ $home-red     : #b3202f;   // internship line only
 
   // Internship line: the one thing on the page that is boxed and red
   .seeking {
-    margin: 1.3em 0 0;
+    margin: 1.8em 0 0;
     padding: 0.85em 1.2em;
     border-left: 3px solid $home-red;
     border-radius: 0 6px 6px 0;
@@ -135,123 +135,131 @@ $home-red     : #b3202f;   // internship line only
 }
 
 /*
-   Sidebar
+   Page header: portrait on the left, name, introduction and contact links on the right
    ========================================================================== */
 
-$sidebar-width: 200px;
+// One column: the article takes the full width
+#main > .page {
+  float: none;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
 
-.sidebar {
-  @include breakpoint($large) {
-    width: $sidebar-width;
+.hero {
+  display: grid;
+  grid-template-columns: 200px minmax(0, 1fr);
+  grid-template-areas: "portrait name" "portrait bio" "portrait links";
+  grid-template-rows: auto auto 1fr;
+  column-gap: 2em; // same columns as the paper list below, so the text lines up
+  margin-top: 1.4em;
+
+  @include breakpoint(max-width $small) {
+    grid-template-columns: 92px minmax(0, 1fr);
+    grid-template-areas: "portrait name" "bio bio" "links links";
+    grid-template-rows: auto;
+    column-gap: 1.2em;
+    align-items: center;
+    margin-top: 0.6em;
   }
 }
 
-.page {
-  @include breakpoint($large) {
-    width: calc(100% - #{$sidebar-width} - 3.4em);
-    padding-left: 0;
-  }
-}
-
-// Portrait: slightly taller than a circle (cropped, never squeezed)
-.author__avatar img {
+.hero__portrait {
+  grid-area: portrait;
+  width: 100%;
+  height: auto;
   aspect-ratio: 7 / 8;
   border-radius: 50%;
   object-fit: cover;
   object-position: 50% 62%; // the face sits below the middle of the photo
+}
 
-  @include breakpoint($large) {
-    width: 164px;
-    padding: 0;
-    border: 0;
+.page__content .hero__name {
+  grid-area: name;
+  margin: 0.1em 0 0.35em;
+  padding: 0;
+  border: 0;
+  font-family: "Source Serif 4", $home-serif;
+  font-size: 2.4em;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  line-height: 1.2;
+
+  &:after {
+    display: none;
+  }
+
+  span {
+    margin-left: 0.3em;
+    color: $home-muted;
+    font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", sans-serif;
+    font-size: 0.6em;
+    font-weight: 400;
+    letter-spacing: 0.04em;
+  }
+
+  @include breakpoint(max-width $small) {
+    margin: 0;
+    font-size: 1.95em;
+
+    span {
+      display: block;
+      margin: 0.2em 0 0;
+    }
   }
 }
 
-.sidebar .author__name {
-  margin: 0;
-  color: $home-ink;
-  font-size: 1.5em;
-  line-height: 1.25;
+.hero__bio {
+  grid-area: bio;
+  font-size: 1.04em;
+  line-height: 1.7;
 
-  @include breakpoint($large) {
-    margin-top: 0.8em;
+  p {
+    margin: 0;
+  }
+
+  @include breakpoint(max-width $small) {
+    margin-top: 1em;
   }
 }
 
-.author__name-native {
-  display: block;
-  margin-top: 0.25em;
-  color: $home-muted;
-  font-size: 0.68em;
-  font-weight: 400;
-  letter-spacing: 0.1em;
+.hero__links {
+  grid-area: links;
 }
 
-.sidebar .author__bio {
-  margin: 0.7em 0 0;
-  color: $home-text;
-  font-size: 0.95em;
-  text-wrap: pretty;
-}
-
-.sidebar .author__urls li {
-  margin: 0;
-  color: $home-text;
-  font-size: 0.95em;
+// Contact links: one row of icon tiles, one colour, blue under the mouse
+.contact-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 1.1em;
 
   a {
-    margin: 0;
-    padding: 0;
-    font-size: 1em;
+    display: grid;
+    place-items: center;
+    width: 40px;
+    height: 40px;
+    border: 1px solid #dfe4ea;
+    border-radius: 9px;
+    background: #fff;
+    color: $home-ink;
+    font-size: 17px;
+    line-height: 1;
+    text-decoration: none;
+    transition: color 0.18s, border-color 0.18s;
 
-    &:hover {
-      color: $home-navy;
+    &:hover,
+    &:focus-visible {
+      border-color: #2a6fd6;
+      color: #2a6fd6;
       text-decoration: none;
     }
   }
 
-  + li {
-    margin-top: 0.5em;
-  }
-
-  i {
-    width: 1.3em;
-    margin-right: 0.45em;
-    text-align: center;
-  }
-}
-
-.sidebar .author__urls .author__focus {
-  margin: 0.6em 0 1.1em;
-  padding-bottom: 1.1em;
-  border-bottom: 1px solid $home-line;
-  color: $home-muted;
-  text-wrap: balance;
-  white-space: normal;
-}
-
-// Below the sidebar breakpoint: portrait and name in a row, contact icons underneath
-.profile_box {
-  @include breakpoint(max-width ($large - 1px)) {
-    flex-wrap: wrap;
-    column-gap: 1em;
-
-    .author__content {
-      flex: 1;
-    }
-
-    .author__urls-wrapper {
-      width: 100%;
-      margin-top: 0.8em;
-    }
-
-    .author__urls_sm {
-      display: flex;
-      gap: 1.1em;
-      padding: 0;
-      font-size: 1.45em;
-      color: $home-muted;
-    }
+  svg {
+    display: block;
+    width: 17px;
+    height: 17px;
   }
 }
 
@@ -360,7 +368,7 @@ $sidebar-width: 200px;
 .paper-box {
   display: grid;
   grid-template-columns: 200px minmax(0, 1fr);
-  column-gap: 1.6em;
+  column-gap: 2em;
   align-items: center;
   padding: 1.15em 0;
 
@@ -587,4 +595,26 @@ $sidebar-width: 200px;
     outline: 2px solid rgba($home-navy, 0.4);
     outline-offset: 2px;
   }
+}
+
+/*
+   Footer
+   ========================================================================== */
+
+.site-footer {
+  border-top: 1px solid $home-line;
+  color: $home-muted;
+  font-family: $sans-serif;
+  font-size: 0.86em;
+}
+
+.site-footer__inner {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.3em 1.5em;
+  box-sizing: border-box;
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 1.5em 1.16em; // 15px, in line with the page text
 }

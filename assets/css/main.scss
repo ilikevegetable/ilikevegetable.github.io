@@ -20,36 +20,14 @@
 
 @import "utilities";
 @import "animations";
-@import "tables";
-@import "buttons";
-@import "notices";
 @import "masthead";
 @import "navigation";
-@import "footer";
-@import "syntax";
-
-@import "forms";
 
 @import "page";
-@import "archive";
-@import "sidebar";
 
 @import "vendor/font-awesome/fontawesome";
 @import "vendor/font-awesome/solid";
 @import "vendor/font-awesome/brands";
-@import "vendor/magnific-popup/magnific-popup";
 @import "print";
 @import "latte-gallery";
 @import "home";
-
-// Colored sidebar icons (LinkedIn and GitHub already use their brand colors)
-.author__urls {
-    .fa-map-marker      { color: #e57373; }  // soft red pin
-    .fa-envelope {                           // blue gradient like macOS Mail
-        background: linear-gradient(180deg, #52b8ff 0%, #1471f0 100%);
-        -webkit-background-clip: text;
-        background-clip: text;
-        color: transparent;
-    }
-    .fa-graduation-cap  { color: #4285f4; }  // Google Scholar blue
-}

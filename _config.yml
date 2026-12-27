@@ -9,10 +9,6 @@
 title                    : "Donghong Cai - Homepage"
 description              : "Working on LLMs, dLLMs, structured data synthesis, and graph learning."
 repository               : "ilikevegetable/ilikevegetable.github.io"
-google_scholar_stats_use_cdn : true
-
-# google analytics
-google_analytics_id      :  # get google_analytics_id from https://analytics.google.com/analytics/
 
 # SEO Related
 google_site_verification :  # get google_site_verification from https://search.google.com/search-console/about
@@ -23,74 +19,24 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 author:
   name             : "Donghong Cai <br> (蔡东鸿)"
   avatar           : "images/img/profile_my_retouched.jpg"
-  bio              : "Third-year PhD student at Washington University in St. Louis."
-  location         : St. Louis, MO
-  employer         :
-  pubmed           : 
-  googlescholar    : "https://scholar.google.com/citations?user=-oxPn2AAAAAJ&hl=en&authuser=1"
   email            : "donghongcai98@gmail.com"
-  researchgate     :  # e.g., "https://www.researchgate.net/profile/yourprofile"
-  uri              :
-  bitbucket        :
-  codepen          :
-  dribbble         :
-  flickr           :
-  facebook         :
-  foursquare       :
+  googlescholar    : "https://scholar.google.com/citations?user=-oxPn2AAAAAJ&hl=en&authuser=1"
   github           : "ilikevegetable"
-  google_plus      :
-  keybase          :
-  instagram        :
-  impactstory      : # e.g., "https://profiles.impactstory.org/u/xxxx-xxxx-xxxx-xxxx"
-  lastfm           :
   linkedin         : "donghong-cai-6246a2200/"
-  dblp             : # e.g., "https://dblp.org/pid/xx/xxxx.html"
-  orcid            : # e.g., "https://orcid.org/xxxx"
-  pinterest        :
-  soundcloud       :
-  stackoverflow    : # http://stackoverflow.com/users/123456/username
-  steam            :
-  tumblr           :
-  twitter          : 
-  vine             :
-  weibo            :
-  xing             :
-  youtube          :
-  wikipedia        :
+  cv               : "/repos/CV_DonghongCai_1217.pdf"  # used by the CV icon and "Find my CV here"
 
 
 # Reading Files
 include:
-  - .htaccess
   - _pages
-  - files
   - repos
 exclude:
-  - docs
-  - google_scholar_crawler
-  - "*.sublime-project"
-  - "*.sublime-workspace"
-  - .asset-cache
   - .bundle
-  - .jekyll-assets-cache
   - .sass-cache
-  - .github
-  - CHANGELOG
-  - Capfile
   - Gemfile
-  - Gruntfile.js
   - LICENSE
-  - README
-  - Rakefile
-  - assets/js/_main.js
-  - assets/js/plugins
-  - assets/js/vendor
-  - config
-  - gulpfile.js
-  - log
-  - node_modules
-  - package.json
-  - tmp
+  - README.md
+  - run_server.sh
   - vendor
 keep_files:
   - .git
@@ -126,7 +72,6 @@ defaults:
       type: pages
     values:
       layout: default
-      author_profile: true
 
 
 # Sass/SCSS
@@ -142,23 +87,5 @@ timezone: Asia/Shanghai # http://en.wikipedia.org/wiki/List_of_tz_database_time_
 
 # Plugins
 plugins:
-  - jekyll-paginate
   - jekyll-sitemap
-  - jekyll-gist
-  - jekyll-feed
   - jekyll-redirect-from
-# mimic GitHub Pages with --safe
-whitelist:
-  - jekyll-paginate
-  - jekyll-sitemap
-  - jekyll-gist
-  - jekyll-feed
-  - jemoji
-
-
-# HTML Compression
-# - http://jch.penibelst.de/
-compress_html:
-  clippings: all
-  ignore:
-    envs: development
