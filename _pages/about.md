@@ -59,7 +59,7 @@ My research focuses on LLMs, dLLMs, structured data synthesis, and graph learnin
 <span class="paper-venue">KDD 2023</span> <span class="paper-links">[code](https://github.com/ilikevegetable/MBrain)</span>
 {: .paper-meta}
 
-[MBrain: A Multi-channel Self-Supervised Learning Framework for Brain Signals](https://dl.acm.org/doi/pdf/10.1145/3580305.3599426)
+[MBrain: A Multi-channel Self-Supervised Learning Framework for Brain Signals](https://arxiv.org/pdf/2306.13102)
 {: .paper-title}
 
 **Donghong Cai\***, [Junru Chen](https://mrnobodycali.github.io/)\*, [Yang Yang](http://yangy.org/), Teng Liu, Yafeng Li
